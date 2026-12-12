@@ -1,31 +1,31 @@
-*update.json
+# Legacy installs can keep the editor alongside index.html.
 *.exe
 *.pyc
 *.spec
+*.lnk
 *.txt
+/*.py
+/tabs/
+/tests/
+/sparta-bornem-main/
+.studio-*.tmp
 dist/
 build/
-
 __pycache__/
 
 venv/
 env/
 .venv/
-*/venv/
-*/env/
-*/.venv/
 *venv_editor/
 *build-env/
-*.vscode/
+.vscode/
 
 .DS_Store
 Thumbs.db
 
-# Editor source and release metadata are versioned; generated binaries stay in releases.
-!ThibertaWebsiteEditor.spec
-!version_info.txt
-!requirements-editor.txt
-!update.json
+# Keep the root update.json available for installed 1.x editors.
+*update.json
+!/update.json
 .editor-recovery/
 .release-backup-location
 additional-editor-fixes.patch

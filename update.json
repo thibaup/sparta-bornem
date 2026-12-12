@@ -1,6 +1,6 @@
 {
-  "version": "1.5.3.0",
-  "exe_url": "https://github.com/thibaup/sparta-bornem/releases/download/v1.5.3/ThibertaWebsiteEditor.exe",
+  "version": "2.0.1.0",
+  "exe_url": "https://github.com/thibaup/thiberta-studio/releases/latest/download/ThibertaWebsiteEditor.exe",
   "mandatory": false,
-  "notes": ""
+  "notes": "De editor heet nu Thiberta Studio. Sla je werk op en sluit de oude editor. Open de download en kies je bestaande websitemap met index.html. Volgende editorupdates komen rechtstreeks uit Thiberta Studio."
 }
